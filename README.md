@@ -1,5 +1,10 @@
 # Claude Code 완전 마스터 가이드
 
+## 이 레포의 위치 (agent-research-map 기준)
+- **속하는 축**: 축 1(구성) — Claude Code를 실제로 세팅하고 하네스를 구현하는 실전 구성 관점을 제공한다
+- **전체 지도**: https://github.com/tenacl/agent-research-map
+- **다음에 읽을 것**: [claude-code-study](https://github.com/tenacl/claude-code-study)
+
 > 온보딩 → 응용 → 멀티에이전트 운용 → 하네스 엔지니어링까지  
 > `.claude/` 폴더 해부 + 유출 시스템 프롬프트 분석 결합본  
 > 정리: 익환 (2026-04-04)
